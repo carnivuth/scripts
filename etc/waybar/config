@@ -183,11 +183,6 @@
       "format": "  ",
       "on-click":"~/.local/bin/git_utils.sh sync",
     },
-    "custom/nxtcdd": {
-      "tooltip-format":"run sync with nxtcdd script",
-      "format": "  ",
-      "on-click":"~/.local/bin/nxtcdd.sh restart_all",
-    },
     "custom/weather": {
       "format": "{}",
       "tooltip": true,
