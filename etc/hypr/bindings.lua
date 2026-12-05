@@ -67,6 +67,10 @@ hl.bind("SUPER + CTRL + M", hl.dsp.exec_cmd(bin_directory .. "/player.sh quit"))
 hl.bind("SUPER + G", hl.dsp.exec_cmd(bin_directory .. "/L.sh ghrepo"))
 hl.bind("SUPER + SHIFT + G", hl.dsp.exec_cmd(bin_directory .. "/L.sh ghpage"))
 
+-- manage packages
+hl.bind("SUPER + P", hl.dsp.exec_cmd(bin_directory .. "/L.sh ipackage"))
+hl.bind("SUPER + SHIFT + P", hl.dsp.exec_cmd(bin_directory .. "/L.sh rpackage"))
+
 -- open clipboard history menu
 hl.bind("SUPER + C", hl.dsp.exec_cmd(bin_directory .. "/L.sh clipboard"))
 
