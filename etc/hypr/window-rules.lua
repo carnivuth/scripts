@@ -98,10 +98,12 @@ hl.window_rule({match = { class = ".*RetroArch.*"}, fullscreen = true, workspace
 hl.window_rule({match = { class = "edopro"}, workspace = gamesWorkspace })
 
 hl.window_rule({match = { class = "([Ss]uper[Tt]ux[Kk]art)"}, tile = true, workspace = gamesWorkspace })
+hl.window_rule({match = { class = "ludo-desktop"}, tile = true, workspace = gamesWorkspace })
 
 hl.window_rule({match = { class = "steam", title = "Steam"}, float = true, center = true, size = {floating_width,floating_height} })
 hl.window_rule({match = { class = "xdg-desktop-portal-gtk"}, float = true, center = true, size = {floating_width,floating_height} })
 hl.window_rule({match = { class = "steam"}, float = true })
+
 
 -- move games to workspace gamesWorkspace
 hl.window_rule({match = { class = "(steam_app_[0-9]+)"}, float = false, fullscreen = true, workspace = gamesWorkspace })
