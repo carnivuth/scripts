@@ -80,7 +80,7 @@ hl.window_rule({match = { class = "(org.strawberrymusicplayer.strawberry)"}, flo
 hl.window_rule({match = { class = "(org.strawberrymusicplayer.strawberry)", title = ".*(Settings — Strawberry Music Player).*" }, float = true,center = true, size = {floating_width,floating_height} })
 hl.window_rule({match = { class = "(org.strawberrymusicplayer.strawberry)",title = ".*(Sponsoring Strawberry — Strawberry Music Player).*"}, float = true,center = true })
 
-hl.window_rule({match = { class = "(org.mozilla.Thunderbird)"}, workspace = mailWorkspace })
+hl.window_rule({match = { class = "(org.mozilla.Thunderbird)"}, workspace = mailWorkspace, no_initial_focus = true})
 hl.window_rule({match = { class = "(org.mozilla.Thunderbird)", title  = ".*(Write).*"}, float = true,center = true, size = {floating_width,floating_height}, })
 hl.window_rule({match = { class = "(org.mozilla.Thunderbird)", title = ".*(Reminder).*"}, float = true,center = true, size = {floating_width,floating_height} })
 
