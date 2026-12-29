@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := install
-.PHONY: $(addprefix dep-, $(DEPS)) deps links hooks install update $(HOME)/.bashrc $(HOME)/.ssh/config /etc/sudoers.d/$(USER) $(HOME)/.local/share/MangoHud
+.PHONY: $(addprefix dep-, $(DEPS)) deps links hooks install update $(HOME)/.bashrc /etc/sudoers.d/$(USER)
 
 DEPS= hyprland hyprshot hyprpicker hyprpolkitagent hyprlock hypridle hyprpaper xdg-desktop-portal-hyprland dosfstools discord gamemode mangohud udiskie bash-completion wol parallel inotify-tools wireshark-cli fastfetch pinentry-bemenu btop cliphist which starship rsync stow ffmpeg gawk wf-recorder calc tmux fzf lazygit network-manager-applet playerctl pamixer gnome-themes-extra jq bluez-utils ttf-dejavu mpv ranger thunderbird adwaita-icon-theme libnotify pop-icon-theme pavucontrol firefox telegram-desktop papirus-icon-theme brightnessctl mpv-mpris ttf-font-awesome github-cli socat blueman vim alacritty nm-connection-editor noto-fonts-emoji noto-fonts-cjk greetd greetd-tuigreet wev ttf-jetbrains-mono-nerd waybar bemenu-wayland bemenu-ncurses bemenu qt6-wayland wl-clipboard dunst curl retroarch upower libsecret
 
@@ -55,10 +55,5 @@ dep-%:
 
 links: $(HOME)/.local/bin $(HOME)/.local/lib $(HOME)/.config $(HOME)/.config/systemd/user $(HOME)/.mozilla/firefox
 
-$(HOME)/.ssh/config:
-	mkdir -p "$(HOME)/.ssh"
-	touch "$(HOME)/.ssh/config"
-	grep -qxF 'Include ~/.config/ssh/config' $@ || echo  "Include ~/.config/ssh/config" >> $@
-
-install: /etc/greetd/config.toml /etc/pam.d/greetd /etc/sudoers.d/$(USER) deps links $(HOME)/.bashrc $(HOME)/.ssh/config $(HOME)/.config/scripts/settings.sh $(HOME)/.local/share/MangoHud hooks
-update: deps links $(HOME)/.bashrc $(HOME)/.ssh/config $(HOME)/.config/scripts/settings.sh $(HOME)/.local/share/MangoHud hooks
+install: /etc/greetd/config.toml /etc/pam.d/greetd /etc/sudoers.d/$(USER) deps links $(HOME)/.bashrc $(HOME)/.config/scripts/settings.sh hooks
+update: deps links $(HOME)/.bashrc $(HOME)/.config/scripts/settings.sh hooks
