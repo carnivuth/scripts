@@ -3,6 +3,11 @@ hl.env("QT_QPA_PLATFORMTHEME","gtk3")
 hl.env("XDG_SESSION_TYPE","wayland")
 hl.env("DESKTOP_SESSION","hyprland")
 hl.env("EDITOR","nvim")
+-- possible values
+-- MENU_BACKEND="fzf --prompt"
+-- MENU_BACKEND="wofi -d --show dmenu -p"
+-- MENU_BACKEND="fuzzel  -d -p"
+-- MENU_BACKEND="rofi -dmenu -p"
 hl.env("MENU_BACKEND","bemenu -p")
 hl.env("GDK_SCALE","2")
 hl.env("TERM","alacritty")

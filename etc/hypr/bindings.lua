@@ -1,10 +1,4 @@
 local bin_directory = "~/.local/bin/"
--- possible values
--- menu_backend="fzf --prompt"
--- menu_backend="wofi -d --show dmenu -p"
--- menu_backend="fuzzel  -d -p"
--- menu_backend="rofi -dmenu -p"
-local menu_backend = "bemenu -p"
 local step = 100
 
 -- open terminal
