@@ -40,9 +40,6 @@ $(HOME)/.config/systemd/user: systemd
 /etc/sudoers.d/$(USER):
 	echo "$(USER) ALL=(ALL:ALL) NOPASSWD:/bin/pacman" |sudo tee "/etc/sudoers.d/$(USER)"
 
-$(HOME)/.local/share/MangoHud:
-	mkdir -p $@
-
 $(HOME)/.bashrc:
 	touch $@
 	grep -qxF 'source $$HOME/.config/scripts/settings.sh' $@ || echo 'source $$HOME/.config/scripts/settings.sh' >> $@
