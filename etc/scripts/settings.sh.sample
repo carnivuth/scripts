@@ -1,26 +1,6 @@
 #!/bin/bash
 export PATH="$HOME/.local/bin:$PATH"
 
-# setup default fzf options
-export FZF_DEFAULT_OPTS='--cycle --bind "tab:toggle-up,btab:toggle-down"'
-
-# import fzf integration
-eval  "$(fzf --bash)"
-
-# starship integration
-eval "$(starship init bash)"
-
-#ls aliases
-alias ls='ls --color=auto '
-alias ll='ls --color=auto -pl'
-alias la='ls --color=auto -pa'
-alias lla='ls --color=auto -pla'
-alias s='sudo'
-alias pacman='pacman --color=auto'
-alias update='pkg_manager.sh update'
-alias open='gio open'
-alias psp_backup='mountpoint /run/media/$(whoami)/disk/ && tar -cvf "/home/matteo/Nextcloud/psp/saves-backup-$(date '\''+%M-%S-%d-%m-%Y'\'').tar.gz" -C /run/media/matteo/disk/PSP/ SAVEDATA/'
-
 SCRIPTS_LOGS_FOLDER="$HOME/.local/log/scripts" ;
 SCRIPTS_RUN_FOLDER="/tmp/scripts"
 SCRIPTS_LOCAL_FOLDER="$HOME/.local/cache/scripts"
